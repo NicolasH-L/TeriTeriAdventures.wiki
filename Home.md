@@ -4,7 +4,7 @@
 <table>
 <thead>
 <tr>
-<th>Controls/Contrôle</th>
+<th>Controls/Contrôles</th>
 <th>Keyboard keys/Touches clavier</th>
 </tr>
 </thead>
